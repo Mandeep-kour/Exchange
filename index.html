@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proof of Reserves Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero-section">
+      <div class="hero-copy">
+        <span class="eyebrow">Proof of Reserves</span>
+        <h1>Verify that all Binance account balances are fully backed 1:1.</h1>
+        <p>Trusted audit transparency with live reserve ratios, Merkle proof validation, and secure proof tracking for the assets you trust.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#report">View Report</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card">
+          <div class="cube-shell">
+            <div class="cube-face cube-face-top"></div>
+            <div class="cube-face cube-face-front"></div>
+            <div class="cube-face cube-face-side"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="info-bar">
+      <div class="info-bar-left">
+        <div class="field">
+          <label>Audit Time</label>
+          <select>
+            <option>07/04/2026 02:00 UTC</option>
+            <option>07/01/2026 12:00 UTC</option>
+          </select>
+        </div>
+        <div class="field text-field">
+          <span class="label">Verification Mechanism</span>
+          <span>Merkle Proof</span>
+        </div>
+      </div>
+      <div class="info-bar-middle">
+        <span class="label">Merkle Root Hash</span>
+        <p>0x9b2c4d7f8a74d53ec4f635612ad10bb1b29c4e396fae6bdc8a1fef0d9d782b74</p>
+      </div>
+      <div class="info-bar-actions">
+        <button class="btn btn-secondary">Download All Address</button>
+        <button class="btn btn-ghost">Learn More</button>
+      </div>
+    </section>
+
+    <section id="report" class="assets-grid">
+      <div class="section-header">
+        <div>
+          <p class="section-subtitle">Reserve Ratios</p>
+          <h2>Validated asset coverage at a glance</h2>
+        </div>
+      </div>
+      <div class="grid-cards">
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge btc">BTC</div>
+            <div>
+              <p class="token-name">Bitcoin Ratio</p>
+              <span class="token-ratio">100.03%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>618,921.21</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>619,125.12</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>2,320.11</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>616,805.10</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge eth">ETH</div>
+            <div>
+              <p class="token-name">Ethereum Ratio</p>
+              <span class="token-ratio">100.00%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>3,089,126.74</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>3,089,126.74</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>4,812.50</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>3,084,314.24</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge usdt">USDT</div>
+            <div>
+              <p class="token-name">Tether Ratio</p>
+              <span class="token-ratio">105.62%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>35,149,427,409</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>37,153,103,812</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>12,502,430</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>37,140,601,382</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge bnb">BNB</div>
+            <div>
+              <p class="token-name">BNB Ratio</p>
+              <span class="token-ratio">100.96%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>42,063,697</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>42,493,225</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>1,043,082</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>41,450,143</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge sol">SOL</div>
+            <div>
+              <p class="token-name">Solana Ratio</p>
+              <span class="token-ratio">100.00%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>24,840,481,713</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>24,840,481,713</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>198,007</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>24,642,474,706</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge usdc">USDC</div>
+            <div>
+              <p class="token-name">USDC Ratio</p>
+              <span class="token-ratio">105.45%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>3,807,701,217,045</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>4,016,115,703,609</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>79,114,031</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>3,937,001,672,578</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="card-head">
+            <div class="token-badge xrp">XRP</div>
+            <div>
+              <p class="token-name">XRP Ratio</p>
+              <span class="token-ratio">101.01%</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="data-row">
+              <span>User Assets</span>
+              <strong>2,397,308,007,673</strong>
+            </div>
+            <div class="data-row">
+              <span>Exchange Reserves</span>
+              <strong>2,421,679,001,872</strong>
+            </div>
+            <div class="divider"></div>
+            <div class="data-row small">
+              <span>Borrowed Funds</span>
+              <span>24,411,200</span>
+            </div>
+            <div class="data-row small">
+              <span>Net Balance</span>
+              <span>2,397,283,462</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="pagination-bar">
+        <button class="page-number active">1</button>
+        <button class="page-number">2</button>
+        <button class="page-number">3</button>
+        <button class="page-number">4</button>
+      </div>
+    </section>
+
+    <section class="bottom-info">
+      <div class="bottom-copy">
+        <p class="section-subtitle">What is Proof of Reserves (PoR)?</p>
+        <h2>Proof of Reserves shows that the assets held in custody match the funds owed to users.</h2>
+        <p>When we say Proof of Reserves, we are explicitly referring to those assets that the exchange holds on behalf of its users. This means that we are showing evidence and proof that Binance has the funds to cover user balances 1:1, with no undisclosed liabilities. By verifying Merkle root hashes and audit snapshots, users can confirm their holdings are included in the reserve set.</p>
+      </div>
+      <div class="bottom-visual">
+        <div class="wallet-illustration">
+          <div class="wallet-card"></div>
+          <div class="shield"></div>
+          <div class="gold-coins"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-grid">
+      <article class="feature-card">
+        <div class="feature-icon">T</div>
+        <h3>Transparency</h3>
+        <p>Full visibility into reserve ratios and proof-of-reserve validation for asset security.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">S</div>
+        <h3>Safety</h3>
+        <p>Secure audit mechanisms and Merkle proofs help ensure every asset is backed correctly.</p>
+      </article>
+      <article class="feature-card">
+        <div class="feature-icon">P</div>
+        <h3>Protected</h3>
+        <p>Safeguards and rigorous validation build confidence in the custody and reserve model.</p>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
