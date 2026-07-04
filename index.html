@@ -9,15 +9,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="page-home">
   <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">Reserves<span>Proof</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="report.html">Report</a>
+        <a href="features.html">Features</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="btn btn-secondary header-cta" href="report.html">Open Report</a>
+    </header>
+
     <header class="hero-section">
       <div class="hero-copy">
         <span class="eyebrow">Proof of Reserves</span>
         <h1>Verify that all Binance account balances are fully backed 1:1.</h1>
         <p>Trusted audit transparency with live reserve ratios, Merkle proof validation, and secure proof tracking for the assets you trust.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#report">View Report</a>
+          <a class="btn btn-primary" href="report.html">View Report</a>
         </div>
       </div>
       <div class="hero-visual">
@@ -290,7 +300,7 @@
       </div>
     </section>
 
-    <section class="features-grid">
+    <section id="features" class="features-grid">
       <article class="feature-card">
         <div class="feature-icon">T</div>
         <h3>Transparency</h3>
@@ -308,5 +318,25 @@
       </article>
     </section>
   </div>
+
+  <footer id="about" class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">Reserves<span>Proof</span></a>
+        <p>Transparent reserve reporting designed for clarity, trust, and faster verification.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="report.html">Asset Report</a>
+        <a href="features.html">Security Features</a>
+        <a href="about.html">About Proof</a>
+      </div>
+      <div class="footer-cta">
+        <h3>Stay informed</h3>
+        <p>Track live reserve health with a cleaner and more professional audit experience.</p>
+        <a class="btn btn-primary" href="report.html">View Audit</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
